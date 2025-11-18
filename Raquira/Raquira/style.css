@@ -1,0 +1,778 @@
+/* Contenedor del encabezado */
+.encabezado {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Logo */
+.logo {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+}
+
+/* Título */
+header h1 {
+    font-size: 28px;
+    margin: 0;
+    color: #5a3d2b; /* color artesanal café */
+}
+
+/* Menú */
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    padding: 0;
+    margin-top: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #5a3d2b;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c8873a; /* tono dorado artesanal */
+}
+/* Colores extraídos del logo */
+:root {
+    --rosado: #ea8599;
+    --naranja: #f7a640;
+    --fondo-claro: #f5f7f8; /* color del fondo del logo */
+}
+
+/* Header completo */
+header {
+    background-color: var(--fondo-claro);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Contenedor del logo + menú */
+.header-container {
+    width: 100%;
+    max-width: 1300px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGO grande (3 veces el tamaño anterior) */
+.logo {
+    width: 180px;   /* 3 veces 60px */
+    height: auto;
+}
+
+/* Menú */
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--rosado);
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--naranja);
+}
+
+body {
+    display: block;
+    flex-direction: column;
+}
+
+main {
+    display: block;
+}
+
+footer {
+    width: 100%;
+    display: block;
+    text-align: center;
+    margin-top: 30px;
+}
+
+
+/* Header ocupa toda la pantalla */
+header {
+    width: 100%;
+    background-color: var(--fondo-claro);
+    padding: 15px 40px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* El contenedor del header NO debe tener max-width */
+.header-container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* El cuerpo debe apilarse */
+body {
+    display: block;
+}
+
+/* main ocupa todo el ancho */
+main {
+    width: 100%;
+    display: block;
+    padding: 40px;
+}
+
+/* footer también ocupa todo el ancho y va abajo */
+footer {
+    width: 100%;
+    text-align: center;
+    margin-top: 40px;
+}
+
+
+
+/* ================================
+   COLORES DEL LOGO
+=================================== */
+:root {
+    --rosado: #ea8599;        /* rosado fuerte */
+    --rosado-suave: #fad9e1;  /* rosado suave elegido */
+    --naranja: #f7a640;       /* naranja del logo */
+    --texto: #4a2f23;         /* café artesanal */
+}
+
+/* ================================
+   HEADER
+=================================== */
+
+header {
+    width: 100%;
+    background-color: var(--rosado-suave);
+    padding: 20px 50px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+    position: relative;
+}
+
+/* Línea decorativa debajo del header */
+header::after {
+    content: "";
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(90deg,
+        var(--rosado), var(--naranja), var(--rosado)
+    );
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+/* Contenedor del logo + menú */
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* LOGO */
+.logo {
+    width: 180px;
+    height: auto;
+    transition: transform .3s;
+}
+
+/* efecto cuando se pasa el mouse por el logo */
+.logo:hover {
+    transform: scale(1.05);
+}
+
+/* ================================
+   NAVEGACIÓN / MENÚ
+=================================== */
+
+nav ul {
+    display: flex;
+    gap: 55px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--texto);
+    padding: 8px 12px;
+    border-radius: 8px;
+    position: relative; 
+    transition: 0.3s ease;
+}
+
+/* Subrayado animado */
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 3px;
+    left: 0;
+    bottom: -3px;
+    background-color: var(--rosado);
+    transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* Hover bonito */
+nav a:hover {
+    color: var(--rosado);
+    transform: translateY(-3px);
+}
+
+/* Efecto más intenso */
+nav a:active {
+    transform: scale(0.95);
+}
+
+/* ================================
+   VIDEO BANNER
+================================ */
+.video-banner {
+    position: relative;
+    width: 100%;
+    height: 550px; /* puedes ajustar */
+    overflow: hidden;
+    border-bottom: 5px solid var(--rosado);
+}
+
+.video-banner video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* hace que el video llene toda la pantalla */
+    filter: brightness(0.75); /* lo oscurece un poco para que el texto se vea */
+}
+
+.banner-texto {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.6);
+}
+
+.banner-texto h1 {
+    font-size: 48px;
+    margin: 0;
+    font-weight: bold;
+}
+
+.banner-texto p {
+    font-size: 22px;
+    margin-top: 10px;
+}
+
+/* Evita scroll horizontal en toda la página */
+body, html {
+  overflow-x: hidden;
+}
+
+/* Contenedor del video */
+.video-container {
+  width: 100%;
+  max-height: 550px;
+  overflow: hidden;
+}
+
+/* Estilo del video */
+.video-container video {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ---- Post (video pequeño) ---- */
+.post-productos {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  padding: 40px 5%;
+  box-sizing: border-box;
+  flex-wrap: wrap; /* para que en pantallas pequeñas el video y las imágenes se apilen */
+}
+
+/* Contenedor del video */
+.post-video {
+  flex: 0 0 360px; /* ancho base del post */
+  max-width: 42%;   /* ocupa hasta ~42% del ancho, ajustable */
+  min-width: 280px;
+}
+
+/* Estilo del elemento video */
+.post-video video {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.18);
+  display: block;
+}
+
+/* Placeholder del área de las mini imágenes (por ahora vacía) */
+
+
+/* ============================
+   POST CENTRADO
+============================ */
+.post-centro {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;  /* centra TODO */
+    gap: 40px;
+    margin-top: 40px;
+}
+
+/* Video centrado y más grande */
+.post-video video {
+    width: 70%;        /* hazlo más grande */
+    max-width: 680px;  /* ancho máximo */
+    border-radius: 14px;
+    box-shadow: 0 6px 22px rgba(0,0,0,0.25);
+}
+
+/* ============================
+   GALERÍA DE 3 IMÁGENES
+============================ */
+.galeria-mini {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    width: 100%;
+}
+
+/* horizontales */
+.img-h {
+    width: 280px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.20);
+    transition: .3s;
+}
+
+/* vertical */
+.img-v {
+    width: 220px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.20);
+    transition: .3s;
+}
+
+/* Hover */
+.img-h:hover,
+.img-v:hover {
+    transform: scale(1.06);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.30);
+}
+
+/* ============================
+   RESPONSIVE
+============================ */
+@media (max-width: 900px) {
+    .post-video video {
+        width: 90%;
+    }
+    
+    .galeria-mini {
+        flex-wrap: wrap;
+    }
+
+    .img-h,
+    .img-v {
+        width: 80%;
+        height: auto;
+        max-width: 350px;
+    }
+}
+
+/* --- POST CENTRADO --- */
+.post-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.post-container video {
+    width: 450px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+}
+
+/* --- FILA DE IMÁGENES HORIZONTALES --- */
+.horizontal-row {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 60px;
+    padding: 0 60px;
+    box-sizing: border-box;
+}
+
+.horizontal-row img.horizontal {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.25);
+}
+
+/* Hace que cada imagen horizontal ocupe la mitad exacta */
+.horizontal-row img.horizontal {
+    flex: 1;
+}
+
+
+body {
+    background-color: #FFE8D6;
+}
+
+.post-with-sides {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.post-center video {
+    width: 380px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.side-img {
+    width: 360px;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.side-img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.25);
+}
+
+.footer {
+    background-color: #2b2b2b;
+    padding: 40px 20px;
+    color: #ffffff;
+    margin-top: 80px;
+    text-align: center;
+    border-top: 4px solid #e18c8c; /* rosado suave */
+}
+
+.footer-content {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.footer-title {
+    font-size: 1.6rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.footer-links {
+    margin: 15px 0;
+}
+
+.footer-links a {
+    color: #f3c6c6;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+}
+
+.footer-copy {
+    margin-top: 20px;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.productos {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.titulo-productos {
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.grid-productos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.producto-card {
+    background: #fff;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    cursor: pointer;
+}
+
+.producto-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.producto-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.producto-card h3 {
+    margin-top: 12px;
+    font-size: 18px;
+    color: #444;
+    font-weight: 600;
+}
+
+/* Placeholder para tarjetas vacías */
+.placeholder {
+    width: 100%;
+    height: 220px;
+    border-radius: 12px;
+    background: #f2e2d5;
+    border: 2px dashed #d6b7a0;
+}
+
+
+.nosotros {
+  padding: 60px 20px;
+  text-align: center;
+  /* background-color eliminado para no sobreescribir tu fondo */
+}
+
+.nosotros h2 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.nosotros p {
+  font-size: 1.1em;
+  max-width: 700px;
+  margin: 0 auto 40px;
+  color: #555;
+}
+
+.equipo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.miembro {
+  background-color: rgba(255,255,255,0.9); /* fondo semi-transparente para destacar sin tapar el fondo general */
+  border-radius: 10px;
+  padding: 20px;
+  width: 220px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.miembro:hover {
+  transform: translateY(-5px);
+}
+
+.miembro img {
+  width: 100%;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.miembro h3 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.miembro p {
+  font-size: 0.95em;
+  color: #666;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .equipo {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Sección de contacto */
+.contacto {
+  padding: 80px 20px;
+  text-align: center;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+.contacto h2 {
+  font-size: 2.8em;
+  margin-bottom: 15px;
+  color: #222;
+  font-weight: 700;
+}
+
+.contacto p {
+  font-size: 1.1em;
+  max-width: 650px;
+  margin: 0 auto 50px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Contenedor flex */
+.contacto-contenedor {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+/* Formulario */
+.contacto-form {
+  background-color: #ffffff;
+  padding: 35px 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 350px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.contacto-form:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.contacto-form input,
+.contacto-form textarea {
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1em;
+  width: 100%;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.contacto-form input:focus,
+.contacto-form textarea:focus {
+  border-color: #4CAF50;
+  box-shadow: 0 0 6px rgba(76, 175, 80, 0.3);
+  outline: none;
+}
+
+.contacto-form button {
+  padding: 14px;
+  background-color: #4CAF50;
+  color: white;
+  font-size: 1.05em;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.contacto-form button:hover {
+  background-color: #45a049;
+  transform: scale(1.03);
+}
+
+/* Información de contacto */
+.info-contacto {
+  background-color: #ffffff;
+  padding: 35px 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  text-align: left;
+  width: 350px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.info-contacto:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.info-contacto h3 {
+  margin-bottom: 18px;
+  color: #222;
+  font-size: 1.4em;
+  font-weight: 600;
+}
+
+.info-contacto p {
+  margin-bottom: 12px;
+  color: #555;
+  font-size: 1em;
+  line-height: 1.5;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .contacto-contenedor {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .info-contacto, .contacto-form {
+    width: 100%;
+    max-width: 450px;
+  }
+}
+
+
+
+.banner img {
+  width: 100%; /* Ancho completo */
+  height: auto; /* Mantiene proporción */
+  display: block; /* Evita espacios extra abajo */
+}
